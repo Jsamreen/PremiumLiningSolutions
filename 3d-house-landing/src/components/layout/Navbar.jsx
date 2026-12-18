@@ -16,6 +16,14 @@ function Navbar() {
 
   const location = useLocation()
 
+  const route = location.pathname + location.hash
+  const [previousRoute, setPreviousRoute] = useState(route)
+
+  if (previousRoute !== route) {
+    setPreviousRoute(route)
+    setMenuOpen(false)
+}
+
   /* =====================================================
      NAVBAR SCROLL STATE
      ===================================================== */
@@ -36,13 +44,6 @@ function Navbar() {
     }
   }, [])
 
-  /* =====================================================
-     CLOSE MENU WHEN ROUTE CHANGES
-     ===================================================== */
-
-  useEffect(() => {
-    setMenuOpen(false)
-  }, [location.pathname, location.hash])
 
   /* =====================================================
      PREVENT BACKGROUND SCROLL WHEN MENU IS OPEN
