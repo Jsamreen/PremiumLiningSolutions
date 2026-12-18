@@ -27,7 +27,7 @@ function Footer() {
           <div className="footer__brand">
 
             <Link
-              href="/"
+              to="/"
               className="footer__logo"
               aria-label="Premium Lining Solutions home"
             >
