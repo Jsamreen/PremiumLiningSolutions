@@ -9,21 +9,21 @@ const teamMembers = [
     name: 'Daniel Markovski',
     role: 'Director',
     bio: 'Daniel is a qualified carpenter and registered DB-U builder with more than 15 years of experience in the building industry. His understanding of the full building process and the structural framework behind every project enables him to lead PLS with a practical, system-based approach, ensuring lining systems are planned around the building rather than simply fitted to it.',
-    image: 'images/about/Daniel-Markovski.webp',
+    image: '/images/about/daniel-markovski.webp',
   },
   {
     id: 'talha-ahmed',
     name: 'Talha Ahmed',
     role: 'Estimating and Operations Manager',
     bio: 'Talha holds a Master of Construction Management from Deakin University and leads estimating and operations at Premium Lining Solutions (PLS). He brings a practical understanding of how decisions made at tender affect costs, scheduling and installation on site. Working closely with builders, suppliers and installation teams, Talha oversees project delivery across plastering, AAC panels, insulation, cladding and wall wrap.',
-    image: 'images/about/Talha-Aejaz.webp',
+    image: '/images/about/talha-aejaz.webp',
   },
   {
     id: 'mohammed-mudasir',
     name: 'Mohammed Mudasir',
     role: 'Junior Estimator',
     bio: 'Mohammed holds a Bachelor of Architecture and specialises in plastering and insulation estimating at Premium Lining Solutions (PLS). He draws on his architectural training to read drawings, check specifications and prepare quantity takeoffs that help the team build accurate quotes with a clear scope of work.',
-    image: 'images/about/Mohammed-Mudassir.webp',
+    image: '/images/about/mohammed-mudassir.webp',
   },
 ]
 
