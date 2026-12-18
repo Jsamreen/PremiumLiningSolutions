@@ -7,20 +7,20 @@ const clubs = ['Sydenham Park', 'Westgate', 'Preston Lions', 'Lalor Sloga']
 // Replace draft content with client-approved names, roles, biographies and images.
 // Image example: '/images/about/team/approved-filename.webp'
 const teamMembers = [
-  { id: 'daniel-markovski', name: 'Daniel Markovski', role: 'Director', bio: '[Add an approved short biography describing this person’s role and responsibilities.]', image: 'public\\images\\about\\Daniel-Markovski.webp' },
+  { id: 'daniel-markovski', name: 'Daniel Markovski', role: 'Director', bio: '[Add an approved short biography describing this person’s role and responsibilities.]', image: 'images/about/Daniel-Markovski.webp' },
   {
     id: 'talha-ahmed',
     name: 'Talha Ahmed',
     role: 'Estimating and Operations Manager',
     bio: 'Talha holds a Master of Construction Management from Deakin University and leads estimating and operations at Premium Lining Solutions (PLS). He brings a practical understanding of how decisions made at tender affect costs, scheduling and installation on site. Working closely with builders, suppliers and installation teams, Talha oversees project delivery across plastering, AAC panels, insulation, cladding and wall wrap.',
-    image: 'public\\images\\about\\Talha-Aejaz.webp',
+    image: 'images/about/Talha-Aejaz.webp',
   },
   {
     id: 'mohammed-mudasir',
     name: 'Mohammed Mudasir',
     role: 'Junior Estimator',
     bio: 'Mohammed holds a Bachelor of Architecture and specialises in plastering and insulation estimating at Premium Lining Solutions (PLS). He draws on his architectural training to read drawings, check specifications and prepare quantity takeoffs that help the team build accurate quotes with a clear scope of work.',
-    image: 'public\\images\\about\\Mohammed-Mudassir.webp',
+    image: 'images/about/Mohammed-Mudassir.webp',
   },
 ]
 const faqs = [
