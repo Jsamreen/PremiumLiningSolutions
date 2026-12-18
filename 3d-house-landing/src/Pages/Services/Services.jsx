@@ -194,18 +194,47 @@ const gallerySlides = [
       'Vertical cladding panels creating a clean, modern exterior finish with a natural timber appearance.',
   },
   {
-    src: '/images/services/services-crsl-07.webp',
-    name: 'Contemporary Weatherboard Home',
-    category: 'COMPLETED RESIDENTIAL EXTERIORS',
-    description:
-      'A double-storey residence featuring horizontal exterior cladding and illuminated architectural details.',
-  },
-  {
     src: '/images/services/services-crsl-08.webp',
     name: 'Interior Plasterboard Finishing',
     category: 'INTERNAL PLASTER SYSTEMS',
     description:
       'Plasterboard walls and detailed ceilings during the jointing and finishing stage of construction.',
+  },
+
+  {
+  src: '/images/services/services-crsl-09.webp',
+  name: 'Skylight & Decorative Cornices',
+  category: 'INTERIOR WALLS & CEILINGS',
+  description:
+    'A skylit hallway featuring decorative ceiling cornices and an arched opening.',
+  },
+  {
+    src: '/images/services/services-crsl-10.webp',
+    name: 'Weatherboard Home Exterior',
+    category: 'EXTERIOR CLADDING',
+    description:
+      'A two-storey home with horizontal weatherboard cladding and detailed gable ends.',
+  },
+  {
+    src: '/images/services/services-crsl-11.webp',
+    name: 'Double-Height Stairwell',
+    category: 'INTERIOR WALLS & CEILINGS',
+    description:
+      'A double-height stairwell with tall wall surfaces, a feature pendant and timber stair detailing.',
+  },
+  {
+    src: '/images/services/services-crsl-12.webp',
+    name: 'Residential Entry Hallway',
+    category: 'INTERIOR FINISHES',
+    description:
+      'An entry hallway featuring an arched opening, detailed door surrounds and warm wall lighting.',
+  },
+  {
+    src: '/images/services/services-crsl-13.webp',
+    name: 'Hallway Wall Detailing',
+    category: 'INTERIOR FINISHES',
+    description:
+      'Hallway wall surfaces and door trim illuminated by decorative wall lights.',
   },
 ]
 

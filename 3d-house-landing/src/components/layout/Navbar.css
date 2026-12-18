@@ -848,3 +848,35 @@
     transition: none;
   }
 }
+
+.navbar {
+  height: 110px;
+}
+
+.navbar__logo {
+  width: 190px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.navbar--scrolled {
+  height: 88px;
+}
+
+.navbar--scrolled .navbar__logo {
+  width: 165px;
+  height: 80px;
+}
+
+@media (max-width: 900px) {
+  .navbar,
+  .navbar--scrolled {
+    height: 88px;
+  }
+
+  .navbar__logo,
+  .navbar--scrolled .navbar__logo {
+    width: 145px;
+    height: 78px;
+  }
+}

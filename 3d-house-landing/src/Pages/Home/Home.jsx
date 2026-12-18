@@ -61,6 +61,11 @@ function Hero() {
       aria-labelledby="hero-title"
     >
       <div className="hero-film__sticky">
+        <div className="hero-monogram" aria-hidden="true">
+          <span>P</span>
+          <span>L</span>
+          <span>S</span>
+        </div>
 
         {/* ================================================
             RESPONSIVE HERO STAGE
@@ -1080,3 +1085,4 @@ export default function Home() {
     </>
   )
 }
+
