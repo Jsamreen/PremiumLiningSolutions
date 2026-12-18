@@ -15,7 +15,7 @@ const projects = [
     number: '02',
     title: 'Exterior Systems',
     location: 'Victoria',
-    category: 'Hebel · Cladding · Wrap',
+    category: 'AAC Panel · Cladding · Wrap',
     image: '/images/Projects/project-02.jpeg',
     size: 'small',
   },

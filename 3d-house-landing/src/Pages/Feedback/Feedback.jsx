@@ -7,7 +7,7 @@ import './Feedback.css'
 
 const services = [
   'Complete Lining Package',
-  'Hebel',
+  'AAC Panel',
   'Cladding',
   'Building Wrap',
   'Insulation',

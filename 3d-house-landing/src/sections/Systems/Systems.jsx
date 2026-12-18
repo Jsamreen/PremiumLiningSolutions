@@ -5,11 +5,11 @@ import './Systems.css'
 const services = [
   {
     number: '01',
-    name: 'HEBEL',
+    name: 'AAC PANEL',
     description:
       'Lightweight wall systems designed for strength, durability and dependable performance.',
-    image: '/images/systems/hebel.jpeg',
-    to: '/services#hebel',
+    image: '/images/systems/aac-panel.jpeg',
+    to: '/services#aac-panel',
   },
   {
     number: '02',

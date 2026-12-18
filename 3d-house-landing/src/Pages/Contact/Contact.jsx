@@ -10,7 +10,7 @@ import './Contact.css'
 
 const categories = [
   'General Enquiry',
-  'Hebel',
+  'AAC Panel',
   'Cladding',
   'Building Wrap',
   'Insulation',
@@ -225,7 +225,7 @@ function Contact() {
               </span>
 
               <p>
-                Hebel · Cladding · Wrap · Insulation ·
+                AAC Panel · Cladding · Wrap · Insulation ·
                 Plaster · Paint
               </p>
 

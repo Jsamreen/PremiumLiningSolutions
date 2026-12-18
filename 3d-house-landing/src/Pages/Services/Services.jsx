@@ -12,15 +12,15 @@ import './Services.css'
 const systems = [
   {
     number: '01',
-    id: 'hebel',
-    name: 'Hebel',
+    id: 'aac-panel',
+    name: 'AAC Panel',
     category: 'EXTERNAL WALL SYSTEM',
-    brand: 'CSR HEBEL',
+    brand: 'AUTOCLAVED AERATED CONCRETE',
     title: 'A solid foundation for the building envelope.',
     description:
-      'Hebel provides a lightweight autoclaved aerated concrete wall system suited to modern residential construction. PLS coordinates the system as part of the broader external lining package.',
-    image: '/images/services/hebel-01.webp',
-    images: ['/images/services/hebel-01.webp', '/images/services/hebel-02.webp', '/images/services/hebel-03.webp'],
+      'AAC Panel provides a lightweight autoclaved aerated concrete wall system suited to modern residential construction. PLS coordinates the system as part of the broader external lining package.',
+    image: '/images/services/aac-panel-01.webp',
+    images: ['/images/services/aac-panel-01.webp', '/images/services/aac-panel-02.webp', '/images/services/aac-panel-03.webp'],
   },
 
   {

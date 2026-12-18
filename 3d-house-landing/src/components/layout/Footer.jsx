@@ -44,6 +44,28 @@ function Footer() {
               From frame to finish.
             </p>
 
+            {/* INSTAGRAM */}
+
+            <a
+              href="https://www.instagram.com/premium_lining_solutions/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer__instagram"
+              aria-label="Follow Premium Lining Solutions on Instagram (opens in a new tab)"
+            >
+              <img
+              
+                src="/images/logos/insta-logo.svg"
+                alt=""
+                className="footer__instagram-icon"
+                width="28"
+                height="28"
+                loading="lazy"
+                decoding="async"
+              />
+              <span>Follow us on Instagram</span>
+            </a>
+
           </div>
 
 
@@ -86,7 +108,7 @@ function Footer() {
 
             <div className="footer__contact">
 
-              <a href="tel:+61451215223">
+              <a href="tel:+61453550445">
                 0413 550 445
               </a>
 

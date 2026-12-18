@@ -10,7 +10,7 @@ const stages = [
   {
     number: '02',
     title: 'ENCLOSE',
-    text: 'Hebel and cladding form durable exterior systems around the structure.',
+    text: 'AAC Panel and cladding form durable exterior systems around the structure.',
   },
   {
     number: '03',

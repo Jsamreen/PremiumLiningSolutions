@@ -221,11 +221,11 @@ function Hero() {
 const services = [
   {
     number: '01',
-    name: 'HEBEL',
+    name: 'AAC PANEL',
     description:
       'Lightweight wall systems designed for strength, durability and dependable performance.',
-    image: '/images/home/hebel.webp',
-    to: '/services#hebel',
+    image: '/images/home/aac-panel.webp',
+    to: '/services#aac-panel',
   },
   {
     number: '02',
@@ -559,7 +559,7 @@ const stages = [
   {
     number: '02',
     title: 'ENCLOSE',
-    text: 'Hebel and cladding form durable exterior systems around the structure.',
+    text: 'AAC Panel and cladding form durable exterior systems around the structure.',
   },
   {
     number: '03',
