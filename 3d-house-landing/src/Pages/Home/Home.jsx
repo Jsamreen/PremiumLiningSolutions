@@ -693,7 +693,7 @@ function CompleteSystem() {
         >
 
           <img
-            src="/images/home/complete_house.webp"
+            src="/images/home/Complete_house.webp"
             alt="Completed Premium Lining Solutions residential project"
             loading="lazy"
             decoding="async"
