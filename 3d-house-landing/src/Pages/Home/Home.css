@@ -4194,3 +4194,198 @@ body {
     height: 580px;
   }
 }
+
+/* Allow the home layout to fit very narrow browser windows. */
+body:has(.hero-film) { min-width: 0; }
+
+/* Hero layout: match the existing navbar and contain the 1.12x house zoom. */
+.hero-film {
+  --nav-h: 110px;
+  padding-top: var(--nav-h);
+}
+
+.hero-film .hero-film__sticky {
+  top: var(--nav-h);
+  height: calc(100svh - var(--nav-h));
+}
+
+.hero-film .hero-film__stage {
+  z-index: 1;
+  width: min(calc(100% - 64px), 1540px);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr);
+  grid-template-rows: none;
+  align-items: center;
+  align-content: center;
+  gap: clamp(24px, 3vw, 56px);
+  padding: 36px 0 64px;
+}
+
+.hero-film .hero-film__content {
+  left: auto;
+  margin: 0;
+  translate: none;
+  max-width: 400px;
+}
+
+.hero-film .hero-film__visual {
+  left: auto;
+  width: min(89.2857%, calc((100svh - var(--nav-h) - 140px) * 16 / 9 / 1.12));
+  max-width: none;
+  margin: 0;
+  translate: none;
+  align-self: center;
+  justify-self: center;
+}
+
+.hero-film .hero-film__description {
+  display: block;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.hero-film .hero-film__button {
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.hero-film.hero-film--static { height: auto; }
+.hero-film.hero-film--static .hero-film__sticky { top: 0; }
+
+/* A single faint PLS monogram, contained behind the foreground at all sizes. */
+.hero-film .hero-monogram {
+  position: absolute;
+  z-index: 0;
+  inset: 5% auto 5% 4%;
+  width: clamp(100px, 26vw, 380px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #28170c;
+  opacity: .022;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-film .hero-monogram span {
+  position: static;
+  font-size: clamp(80px, min(20vw, 25svh), 260px);
+  line-height: .85;
+  flex: 0 0 auto;
+}
+
+/* Stacked layouts grow with their contents instead of cropping the house. */
+@media (max-width: 900px) {
+  .hero-film {
+    --nav-h: 88px;
+    height: auto;
+  }
+
+  .hero-film .hero-film__sticky {
+    position: relative;
+    top: 0;
+    height: auto;
+    min-height: 0;
+  }
+
+  .hero-film .hero-film__stage {
+    position: relative;
+    inset: auto;
+    width: min(calc(100% - 40px), 720px);
+    height: auto;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    align-content: center;
+    row-gap: 56px;
+    padding: clamp(32px, 5svh, 56px) 0 64px;
+  }
+
+  .hero-film .hero-film__content { max-width: 100%; }
+  .hero-film .hero-film__title {
+    font-size: clamp(32px, 10vw, 56px);
+    line-height: 1;
+  }
+  .hero-film .hero-film__eyebrow {
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: .16em;
+    margin-bottom: 12px;
+  }
+  .hero-film .hero-film__description {
+    width: 100%;
+    max-width: 390px;
+    margin-top: 16px;
+  }
+  .hero-film .hero-film__button { margin-top: 18px; }
+  .hero-film .hero-film__visual { width: min(89.2857%, 600px); }
+  .hero-film .hero-film__scroll { display: none; }
+}
+
+/* Short tablets and landscape phones use the available width. */
+@media (min-width: 700px) and (max-width: 900px) and (max-height: 700px) {
+  .hero-film .hero-film__stage {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    grid-template-rows: none;
+    gap: 24px;
+  }
+  .hero-film .hero-film__title { font-size: clamp(34px, 5vw, 44px); }
+}
+
+/* Very short desktop windows must also remain scrollable. */
+@media (min-width: 901px) and (max-height: 600px) {
+  .hero-film { height: auto; }
+  .hero-film .hero-film__sticky {
+    position: relative;
+    top: 0;
+    height: auto;
+  }
+  .hero-film .hero-film__stage {
+    position: relative;
+    inset: auto;
+    height: auto;
+    min-height: 0;
+  }
+  .hero-film .hero-film__visual { width: 89.2857%; }
+  .hero-film .hero-film__scroll { display: none; }
+}
+
+@media (max-width: 360px) {
+  .hero-film .hero-film__stage { width: calc(100% - 32px); }
+  .hero-film .hero-film__button {
+    padding: 10px 12px;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: .1em;
+  }
+}
+
+.hero-film .hero-monogram {
+  position: absolute;
+  inset: 0 auto 0 45%;
+  width: min(85%, 960px);
+  height: auto;
+  transform: translateX(-50%);
+  z-index: 0;
+
+  background: url('/images/logos/pls-logo.svg')
+    center / contain no-repeat;
+
+  filter: grayscale(1) brightness(0);
+  opacity: 0.035;
+  pointer-events: none;
+  user-select: none;
+}
+
+
+.hero-film .hero-monogram span {
+  display: none;
+}
+
+@media (min-width: 901px) {
+  .hero-film .hero-film__content {
+    padding-left: clamp(16px, calc(15vw - 120px), 96px);
+  }
+}
+

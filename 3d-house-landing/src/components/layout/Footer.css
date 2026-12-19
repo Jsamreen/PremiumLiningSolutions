@@ -776,3 +776,45 @@
   }
 
 }
+
+/* Larger footer logo, sized safely within its column */
+.footer__brand {
+  min-width: 0;
+}
+
+.footer__logo {
+  display: block;
+  width: min(100%, 260px);
+}
+
+.footer__logo-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.footer__tagline {
+  margin-top: 1.5rem;
+}
+
+.footer__label {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.16em;
+}
+
+.footer__project-link,
+.footer__bottom > a {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+}
+
+.footer__bottom p,
+.footer__bottom-center {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+}

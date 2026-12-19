@@ -332,7 +332,6 @@ function Services() {
           className="systems-opening__background"
           aria-hidden="true"
         >
-          SYSTEMS
         </div>
 
 

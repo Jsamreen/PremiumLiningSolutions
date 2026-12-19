@@ -1225,3 +1225,25 @@
   .systems-showcase__media { height: 210px; }
   .systems-showcase__info { padding: 16px; }
 }
+
+.systems-opening {
+  isolation: isolate;
+}
+
+.systems-opening .systems-opening__background {
+  display: block;
+  position: absolute;
+  inset: 0 auto 0 45%;
+  width: min(85%, 960px);
+  height: auto;
+  transform: translateX(-50%);
+  z-index: 0;
+
+  background: url('/images/logos/pls-logo.svg')
+    center / contain no-repeat;
+
+  filter: grayscale(1) brightness(0);
+  opacity: 0.035;
+  pointer-events: none;
+  user-select: none;
+}

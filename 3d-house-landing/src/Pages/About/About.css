@@ -22,7 +22,28 @@
 
 /* Company */
 .about-company { position: relative; isolation: isolate; overflow: hidden; background: var(--warm); padding: clamp(65px, 7vw, 105px) 0; }
-.about-company::before { content: ''; position: absolute; z-index: -1; inset: 0; background: url('/images/logos/pls-logo.svg') center / 90% auto no-repeat; opacity: .11; pointer-events: none; }
+/* One consistent watermark treatment at every viewport size. */
+.about-company::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background-image: url('/images/logos/pls-logo.svg');
+  background-position: center;
+  background-size: 85% auto;
+  background-size: min(85%, 960px) auto;
+  background-repeat: no-repeat;
+  filter: grayscale(1) brightness(0);
+  opacity: 0.035;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Keep all company content above the decorative background. */
+.about-company__grid {
+  position: relative;
+  z-index: 1;
+}
 .about-company__grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(35px, 7vw, 105px); }
 .about-company__est { display: block; margin-top: 28px; font-size: 11px; font-weight: 700; letter-spacing: .14em; color: var(--darkgold); line-height: 1.7; }
 .about-company__text { padding-top: 8px; }
@@ -81,7 +102,7 @@
 }
 
 @media (max-width: 900px) {
-  .about-page { padding-top: 72px; }
+  .about-page { padding-top: 88px; }
 }
 
 @media (max-width: 700px) {
@@ -90,7 +111,7 @@
   .about-company, .about-team, .about-faq { padding: 60px 0; }
   .about-company h1, .about-team h2, .about-faq h2 { font-size: clamp(40px, 9vw, 54px); }
   .about-company__text { padding-top: 0; }
-  .about-company::before { font-size: 80vw; bottom: -.12em; color: rgba(40, 23, 12, 0.035); opacity: 1;}
+
   .about-team__grid { grid-template-columns: 1fr; gap: 40px; }
   .about-team__member { width: 100%; max-width: 440px; margin-inline: auto; }
   .about-feature { grid-template-columns: 1fr; padding: 30px 24px; gap: 20px; }
