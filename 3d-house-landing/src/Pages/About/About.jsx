@@ -16,7 +16,7 @@ const teamMembers = [
     name: 'Talha Ahmed',
     role: 'Estimating and Operations Manager',
     bio: 'Talha holds a Master of Construction Management from Deakin University and leads estimating and operations at Premium Lining Solutions (PLS). He brings a practical understanding of how decisions made at tender affect costs, scheduling and installation on site. Working closely with builders, suppliers and installation teams, Talha oversees project delivery across plastering, AAC panels, insulation, cladding and wall wrap.',
-    image: '/images/about/Talha-Ahmed.webp',
+    image: '/images/about/Talha-Aejaz.webp',
   },
   {
     id: 'mohammed-mudasir',
