@@ -157,7 +157,7 @@ function Hero() {
               <img
                 className="hero-film__image"
                 src="/images/home/pls-house-hero.webp"
-                alt="Premium Lining Solutions architectural house cutaway showing cladding, plaster, wall wrap, insulation and framing"
+                alt="Premium Lining Solutions architectural house cutaway showing cladding, plaster, wall wrap, insulation, framing and rendering."
                 fetchPriority="high"
                 decoding="async"
               />
@@ -416,10 +416,7 @@ function Systems() {
                 ease: [0.16, 1, 0.3, 1],
               }}
             >
-              From exterior systems to the final coat,
-              Premium Lining Solutions coordinates the
-              essential layers of the build through one
-              experienced team.
+              From exterior systems to the finishing details, Premium Lining Solutions coordinates the essential layers of the build through one experienced team.
             </motion.p>
 
 
