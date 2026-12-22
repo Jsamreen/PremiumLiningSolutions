@@ -569,7 +569,7 @@ const stages = [
   {
     number: '04',
     title: 'FINISH',
-    text: 'Professional painting completes the build with a clean, consistent result.',
+    text: 'Professional rendering provides a durable, refined exterior finish that complements the architectural design.',
   },
 ]
 
@@ -653,7 +653,7 @@ function CompleteSystem() {
           >
             <p>
               From the building envelope through to
-              the final painted surface, each stage
+              the final rendered surface, each stage
               works as part of a connected system.
             </p>
 
@@ -855,7 +855,7 @@ const benefits = [
     number: '03',
     title: 'One standard.',
     description:
-      'Consistent workmanship from exterior systems through plaster and paint keeps quality aligned from start to finish.',
+      'Consistent workmanship across exterior rendering and internal plaster systems keeps quality aligned from start to finish.',
   },
 ]
 

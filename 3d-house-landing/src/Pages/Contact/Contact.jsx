@@ -15,7 +15,7 @@ const categories = [
   'Building Wrap',
   'Insulation',
   'Plaster',
-  'Painting',
+  'Rendering',
   'Complete Lining Package',
   'Subcontractor Enquiry',
   'Other',
@@ -226,7 +226,7 @@ function Contact() {
 
               <p>
                 AAC Panel · Cladding · Wrap · Insulation ·
-                Plaster · Paint
+                Plaster · Rendering
               </p>
 
             </div>

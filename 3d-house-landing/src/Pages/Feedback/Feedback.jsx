@@ -12,7 +12,7 @@ const services = [
   'Building Wrap',
   'Insulation',
   'Plaster',
-  'Painting',
+  'Rendering',
   'Other',
 ]
 
